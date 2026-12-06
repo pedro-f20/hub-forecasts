@@ -1,26 +1,26 @@
 {
-  "headline": "Better than 2 of 2 teams; 29% less error than the hub ensemble",
-  "period": "2026-27 season, 3 rounds scored, interim; updated 2026-11-29",
+  "headline": "Better than 2 of 2 teams; 24% less error than the hub ensemble",
+  "period": "2026-27 season, 3 rounds scored, interim; updated 2026-12-06",
   "rows": [
     {
       "measure": "Us vs hub ensemble",
-      "value": "0.71",
-      "range": "651 cells"
+      "value": "0.76",
+      "range": "795 cells"
     },
     {
       "measure": "Us vs baseline",
-      "value": "0.72",
-      "range": "714 cells"
+      "value": "0.76",
+      "range": "999 cells"
     },
     {
       "measure": "Us vs JHU-DMD",
-      "value": "0.99",
-      "range": "55 cells"
+      "value": "0.97",
+      "range": "164 cells"
     },
     {
       "measure": "Us vs JHU-DMD_memory",
-      "value": "0.94",
-      "range": "55 cells"
+      "value": "0.72",
+      "range": "164 cells"
     }
   ]
 }
