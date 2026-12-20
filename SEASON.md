@@ -5,11 +5,11 @@ Interim. WIS from the 7 quantiles against the latest truth, cells both models fo
 | hub | comparator | ratio | cells | rounds |
 |---|---|---|---|---|
 | hospital beds | AI4Casting_Hub-Ensemble_v1 | 0.78 | 252 | 3 |
-| hospital beds | AI4Casting_Hub-Quantile_Baseline | 0.95 | 378 | 6 |
+| hospital beds | AI4Casting_Hub-Quantile_Baseline | 0.92 | 462 | 7 |
 | lab positivity | AI4Casting_Hub-Ensemble_v1 | 0.81 | 615 | 3 |
-| lab positivity | AI4Casting_Hub-Quantile_Baseline | 0.73 | 906 | 6 |
+| lab positivity | AI4Casting_Hub-Quantile_Baseline | 0.75 | 1110 | 7 |
 | overall | AI4Casting_Hub-Ensemble_v1 | 0.80 | 867 | 3 |
-| overall | AI4Casting_Hub-Quantile_Baseline | 0.79 | 1284 | 6 |
+| overall | AI4Casting_Hub-Quantile_Baseline | 0.80 | 1572 | 7 |
 
 By round, vs AI4Casting_Hub-Ensemble_v1:
 
@@ -26,14 +26,14 @@ Vs every outside team, both hubs (ranked: shares at least half the widest overla
 
 | team | ratio | cells | ranked |
 |---|---|---|---|
-| DLSPH-fluforecaster | 0.72 | 3 | no |
-| JHU-DMD | 0.97 | 328 | yes |
-| JHU-DMD_memory | 0.67 | 328 | yes |
+| DLSPH-fluforecaster | 1.13 | 6 | no |
+| JHU-DMD | 0.92 | 547 | yes |
+| JHU-DMD_memory | 0.63 | 547 | yes |
 | JHUAPL-DMD | - | 0 | no |
 | JHUAPL-DMD_memory | - | 0 | no |
-| JPAT-QuantEns | 1.26 | 144 | no |
+| JPAT-QuantEns | 1.29 | 216 | no |
 | UBCStat-ARX_Ensemble | - | 0 | no |
 | UBCStat-Climate | - | 0 | no |
 | UGuelph-CompositeCurve | - | 0 | no |
 | UGuelph_AIDM-AdaptEns | - | 0 | no |
-| VTSanghani-PRIME | 0.84 | 72 | no |
+| VTSanghani-PRIME | 0.85 | 144 | no |
