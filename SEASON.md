@@ -32,6 +32,7 @@ Vs every outside team, both hubs (ranked: shares at least half the widest overla
 | JHUAPL-DMD | - | 0 | no |
 | JHUAPL-DMD_memory | - | 0 | no |
 | JPAT-QuantEns | 1.29 | 216 | no |
+| Miutrix-GBQR | - | 0 | no |
 | UBCStat-ARX_Ensemble | - | 0 | no |
 | UBCStat-Climate | - | 0 | no |
 | UGuelph-CompositeCurve | - | 0 | no |
